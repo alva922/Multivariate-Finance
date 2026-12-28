@@ -10,7 +10,7 @@ import seaborn as sns
 # 1. CONFIGURATION
 # ============================================================
 
-API_TOKEN = "64469ca80bd5a1.03505250"
+API_TOKEN = "YOUR API KEY"
 
 if not API_TOKEN:
     raise ValueError("Set the EODHD_API_TOKEN environment variable.")
